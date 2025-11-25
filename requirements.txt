@@ -1,0 +1,8 @@
+fastapi[all]
+uvicorn
+pandas
+openpyxl
+python-multipart
+google-genai
+tabulate
+python-docx # NEW: For generating Word documents
